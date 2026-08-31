@@ -4,7 +4,7 @@ Tags: woocommerce, product compare, compare products, product comparison, compar
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.10
+Stable tag: 1.0.11
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -51,6 +51,25 @@ All strings are translatable through the `versus` text domain, and a `versus.pot
 = How it works =
 
 Adding or removing a product is a single nonce-verified AJAX request; no full page reload. Guest selections are kept in a per-browser cookie for six months and merged into the account on login. The CSS and JavaScript are enqueued only on pages that actually show the compare button or the table.
+
+== Plogins Versus PRO ==
+
+The free plugin is complete for what it does: a Compare button and a comparison
+set, with nothing time-limited and no account to create. **Plogins Versus PRO**
+is a separate add-on that turns that set into a real comparison page:
+
+* **Comparison page shortcode** - `[versus_compare]` renders the shopper's set as a side-by-side table with price, SKU, stock, weight, dimensions, description and every product attribute
+* **Configurable rows** - choose which rows appear and cap how many products can be compared at once
+* **Difference highlighting** - mark the rows where compared products actually differ
+* **Sticky compare bar** - a persistent bar listing the selected products, linking straight to the comparison page
+* **Export** - download the comparison as CSV or PDF, or print it
+* **Category-scoped compare** - keep comparisons to like-for-like products
+
+Versus PRO requires the free plugin and does not replace it. If the free plugin
+is missing or disabled, PRO stays dormant and says so rather than half-working.
+
+* **Plogins Versus PRO** - [plogins.com/versus-pro/](https://plogins.com/versus-pro/)
+* **Pricing** - [plogins.com/versus-pro/pricing/](https://plogins.com/versus-pro/pricing/)
 
 == Installation ==
 
@@ -110,11 +129,17 @@ Versus is fully translatable and ships the `plogins-versus.pot` template. Transl
 
 == Changelog ==
 
+= 1.0.11 =
+* Fixed: the plugin reported an older version number internally than the one it was released under. That number versions the stylesheets and scripts the admin screen loads, so a browser holding the previous files kept them after an update instead of fetching the corrected ones.
+
 = 1.0.10 =
 * Declared compatibility with WooCommerce 11.0.
 
 = 1.0.9 =
 * Fixed the PRO promo on the settings screen quoting a price in PLN. PRO is priced and charged in EUR, so an admin on a Polish site was shown a zloty amount and then billed in euro, and the zloty figure was a fixed conversion that drifted from the real charge as the rate moved. The promo now shows the euro price that is actually taken.
+
+= 1.0.8 =
+* Approved on WordPress.org and renamed to Plogins Versus.
 
 = 1.0.6 =
 * The "View comparison" link now always opens the comparison table. Guests, and customers in stores that hide the account tab, used to land on the shop page with no comparison on it.

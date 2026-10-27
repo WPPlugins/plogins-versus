@@ -4,7 +4,7 @@ Tags: woocommerce, product compare, compare products, product comparison, compar
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.23
+Stable tag: 1.0.24
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -55,7 +55,17 @@ Adding or removing a product is a single nonce-verified AJAX request; no full pa
 
 == Versus Pro ==
 
-Versus Pro is a separate paid plugin that works on top of Versus. It adds:
+Versus Pro is a separate paid plugin that extends Versus.
+
+Included in Versus:
+
+* Compare button
+* Side-by-side table
+* Difference highlighting
+* Guest and customer lists
+* Product cap
+
+Versus Pro adds:
 
 * Comparison page shortcode
 * Configurable rows
@@ -126,6 +136,10 @@ Comparison data stays inside your WordPress database: a custom `{prefix}versus_c
 Versus is fully translatable and ships the `plogins-versus.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.0.24 =
+* The Upgrade to PRO links open the pricing page in the admin's language where plogins.com has one, and tell plogins.com which plugin the visit came from (utm_source, utm_medium and utm_campaign in the link). Nothing is sent from your site.
+* Readme: the PRO section lists what the free plugin includes and what the paid edition adds as two lists, which WordPress.org can display (it does not display tables).
 
 = 1.0.23 =
 * Readme only: a PRO section with links to the paid edition.

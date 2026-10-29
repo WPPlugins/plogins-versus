@@ -4,7 +4,7 @@ Tags: woocommerce, product compare, compare products, product comparison, compar
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.0.24
+Stable tag: 1.0.25
 Requires Plugins: woocommerce
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -52,6 +52,10 @@ All strings are translatable through the `plogins-versus` text domain, and a `pl
 = How it works =
 
 Adding or removing a product is a single nonce-verified AJAX request; no full page reload. Guest selections are kept in a per-browser cookie for six months and merged into the account on login. The CSS and JavaScript are enqueued only on pages that actually show the compare button or the table.
+
+= Works with other Plogins plugins =
+
+* [Shortlist - Wishlist for WooCommerce](https://plogins.com/plogins-shortlist/) - with two or more products on the wishlist, a "Compare these" button opens them in the comparison table, up to your maximum products setting.
 
 == Versus Pro ==
 
@@ -116,6 +120,10 @@ Yes. Difference highlighting and a "differences only" toggle help shoppers focus
 Yes. Logged-in customers get a My Account Compare tab. Guest compare lists can be merged into the account after login.
 
 
+= Does it work with Shortlist? =
+
+Yes, with no setting. Under the Shortlist wishlist, a "Compare these" button replaces the visitor's comparison with the wishlist products, in wishlist order, up to the Maximum products setting, and opens the comparison table. It works without JavaScript.
+
 = Does this plugin work on WordPress Multisite? =
 
 Yes. This plugin is compatible with WordPress Multisite. Network activate it or activate it on individual sites; each site keeps its own settings and data.
@@ -136,6 +144,9 @@ Comparison data stays inside your WordPress database: a custom `{prefix}versus_c
 Versus is fully translatable and ships the `plogins-versus.pot` template. Translations are delivered by WordPress.org language packs from translate.wordpress.org, which is where Polish, German and Spanish are being contributed; the package itself carries no compiled translation files.
 
 == Changelog ==
+
+= 1.0.25 =
+* Shortlist wishlist: with two or more products on the wishlist, a Compare these button puts them in the comparison (up to the comparison limit) and opens the table. Shown only when Shortlist is active and the visitor may compare.
 
 = 1.0.24 =
 * The Upgrade to PRO links open the pricing page in the admin's language where plogins.com has one, and tell plogins.com which plugin the visit came from (utm_source, utm_medium and utm_campaign in the link). Nothing is sent from your site.
